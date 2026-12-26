@@ -38,7 +38,7 @@ Strengthening my problem-solving skills, building practical AI/ML projects, and 
 
 ### 🤝 Let's Connect
 - **GitHub:** [@distortion680-glitch](https://github.com/distortion680-glitch)
-- **LinkedIn:** [Connect with me](https://linkedin.com/in/krishna-mishra-b262193a)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/krishna-mishra-vk18/)
 - **Dev.to:** [@distortion680-glitch](https://dev.to/techiee_07)
 
 ---
