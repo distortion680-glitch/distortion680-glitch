@@ -1,24 +1,25 @@
-# Hey there! 👋 I'm Krishna
+# Hey there! 👋 I'm Krishna Mishra
 
-## Computer Engineering Student | Data Analytics | AI/ML Enthusiast
+## Computer Engineering Student | Exploring Data Science & AI | Building Intelligent Solutions | Focused on Innovation
 
 I'm a computer engineering student who enjoys exploring how technology and data can solve real-world problems. I believe in learning by building, experimenting with new ideas, and continuously improving my technical skills.
 
 I'm particularly interested in **Data Analytics, Machine Learning, and Artificial Intelligence**, and I enjoy working on projects that combine analytical thinking with practical implementation.
 
 ### 🚀 What I'm Exploring
-- 📊 Data Analytics and Data Visualization
+- 📊 Data Driven Analytics and  Visualization
 - 🤖 Machine Learning and Artificial Intelligence
 - 🐍 Python Programming and SQL
 - 🧠 Data Structures and Algorithms
 - 🔍 AI-powered applications and automation
 
-### 🛠️ Tech Stack
-- **Languages:** Python, SQL, C++
-- **Data Analysis:** Pandas, NumPy, Matplotlib, Seaborn
-- **Machine Learning:** Scikit-learn, PyTorch
-- **Visualization:** Power BI, Excel
-- **Tools:** Git, GitHub, VS Code, MySQL
+### 🛠️ Tech Stack & Technologies
+- **Languages:** Python, SQL, C
+- **Data Science:** Pandas, NumPy, SciPy
+- **Machine Learning & Deep Learning:** Scikit-learn, PyTorch, TensorFlow, XGBoost
+- **Generative AI & LLMs:** Hugging Face, LangChain, LangGraph, RAG
+- **AI Agents & Automation:** Agentic AI, AI Agents, Multi-Agent Systems, OpenAI API, Ollama
+- **Development Tools:** Git, GitHub, VS Code, Google Colab, MySQL, FastAPI
 
 ### 💡 Featured Projects
 - **MailXRay:** AI-driven email threat detection application.
